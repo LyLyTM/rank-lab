@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rank-lab"
+version = "0.1.0"
+description = "Toy simulation of Ranking on general graphs (arXiv:2612.27531) with exact permutation-enumeration expectations, FRanking/RDO/IRP variants, adversarial worst-case search and stochastic query-commit matching"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["rank_lab*"]
